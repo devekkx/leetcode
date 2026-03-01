@@ -1,4 +1,4 @@
-package main
+package twosum
 
 func twoSum(nums []int, target int) []int {
 	exists := make(map[int]int)
